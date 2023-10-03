@@ -38,7 +38,7 @@ De grid van "basic lay-out 3" ziet er als volgt uit: 2 kolommen en 3 rijen. Deze
 Omdat de 2 kolommen een gelijke breedte hebben, heb ik ze beiden 1fr 1fr gegeven, zo wordt de kolombreedte van de kolommen gelijk verdeeld over de ruimte.
 Omdat de rij van het element "main" een groot deel van de lengte van de hele ruimte inneemt in vergelijking tot de andere elementen, heb ik dit 5fr gegeven. De rij van het element "footer" is weer ongeveer 5x zo klein als "main", dus heb ik dit 1fr gegeven. Hetzelfde geldt voor de laatste rij "header" en "nav".
 
-Nadat ik er 2 had gedaan, ging de rest ook prima. Aan de advanced lay-outs ben ik niet toegekomen, daar begon ik ook weer een beetje vast te lopen.
+Nadat ik er 2 had gedaan, kon ik deze regels implementeren op de rest van de lay-outs. Aan de advanced lay-outs ben ik niet toegekomen, daar begon ik ook weer een beetje vast te lopen.
 
 # **integreren**
 Ik heb mijn code live gezet door te pushen naar Github.
