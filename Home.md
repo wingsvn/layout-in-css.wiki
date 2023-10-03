@@ -7,13 +7,14 @@ Ik heb nog even naar de powerpoint slides van de les gekeken en de toegevoegde a
 Ik had de eerste layout nagetekend, maar wist verder nog steeds niet hoe ik verder moest. Ik heb mijn klasgenoot gevraagd hoe zij dit heeft aangepakt en bij haar meegekeken met de eerste CSS layout oefening. Ik heb hierna gelijk een beter beeld gekregen bij hoe ik de opdracht moet uitwerken en zowel hoe de code als de breakdownschets moet.
 Hieronder zie je de breakdownschetsen van de 9 basic lay-out oefeningen.
 
-![IMG_7307](https://github.com/wingsvn/layout-in-css/assets/144009709/7eaeb9fd-72e7-49c6-8cea-9e001935560d)
-![IMG_7308](https://github.com/wingsvn/layout-in-css/assets/144009709/64635eee-acc7-4982-9d46-a82db26822eb)
-![IMG_7309](https://github.com/wingsvn/layout-in-css/assets/144009709/f951dab5-b7ba-4d6f-9a43-10696cce51a9)
+
 
 Ik ben begonnen met het benoemen van de elementen in mijn "basic lay-out 1" schets. Vervolgens heb ik grid-lijnen in "basic lay-out 1" ingetekend, hiermee verdeel ik mijn schets in kolommen en rijen. Vervolgens ben ik verder gegaan met bouwen
 Na de eerste ging het schetsen van de rest van de "basic lay-out's" een stuk gemakkelijker.
 
+![IMG_7307](https://github.com/wingsvn/layout-in-css/assets/144009709/49dffa35-cacf-496b-8e1d-bc369d53cfee)
+![IMG_7308](https://github.com/wingsvn/layout-in-css/assets/144009709/3828002f-9cab-4327-b841-d2069a09544d)
+![IMG_7309](https://github.com/wingsvn/layout-in-css/assets/144009709/ea84f2dd-b7b5-45e6-ade7-a25d2bf3d1c6)
 
 # **bouwen**
 Doordat ik mijn schetsen had verdeeld in kolommen en rijen, heb ik een goed beeld gekregen van de vlakverdeling van de layouts. Deze vlakverdeling heb ik kunnen toepassen in mijn code via "grid-template-areas", "grid-template-columns" en "grid-template-rows".
