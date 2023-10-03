@@ -39,6 +39,15 @@ Omdat de 2 kolommen een gelijke breedte hebben, heb ik ze beiden 1fr 1fr gegeven
 Omdat de rij van het element "main" een groot deel van de lengte van de hele ruimte inneemt in vergelijking tot de andere elementen, heb ik dit 5fr gegeven. De rij van het element "footer" is weer ongeveer 5x zo klein als "main", dus heb ik dit 1fr gegeven. Hetzelfde geldt voor de laatste rij "header" en "nav".
 
 Nadat ik er 2 had gedaan, ging de rest ook prima. Aan de advanced lay-outs ben ik niet toegekomen, daar begon ik ook weer een beetje vast te lopen.
+https://wingsvn.github.io/layout-in-css/src/basic/basic-layout-1.html
+https://wingsvn.github.io/layout-in-css/src/basic/basic-layout-2.html
+https://wingsvn.github.io/layout-in-css/src/basic/basic-layout-3.html
+https://wingsvn.github.io/layout-in-css/src/basic/basic-layout-4.html
+https://wingsvn.github.io/layout-in-css/src/basic/basic-layout-5.html
+https://wingsvn.github.io/layout-in-css/src/basic/basic-layout-6.html
+https://wingsvn.github.io/layout-in-css/src/basic/basic-layout-7.html
+https://wingsvn.github.io/layout-in-css/src/basic/basic-layout-8.html
+https://wingsvn.github.io/layout-in-css/src/basic/basic-layout-9.html
 
 # **integreren**
 Ik heb mijn code live gezet door te pushen naar Github.
