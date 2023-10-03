@@ -12,9 +12,10 @@ Hieronder zie je de breakdownschetsen van de 9 basic lay-out oefeningen.
 Ik ben begonnen met het benoemen van de elementen in mijn "basic lay-out 1" schets. Vervolgens heb ik grid-lijnen in "basic lay-out 1" ingetekend, hiermee verdeel ik mijn schets in kolommen en rijen. Vervolgens ben ik verder gegaan met bouwen
 Na de eerste ging het schetsen van de rest van de "basic lay-out's" een stuk gemakkelijker.
 
-![IMG_7307](https://github.com/wingsvn/layout-in-css/assets/144009709/49dffa35-cacf-496b-8e1d-bc369d53cfee)
-![IMG_7308](https://github.com/wingsvn/layout-in-css/assets/144009709/3828002f-9cab-4327-b841-d2069a09544d)
-![IMG_7309](https://github.com/wingsvn/layout-in-css/assets/144009709/ea84f2dd-b7b5-45e6-ade7-a25d2bf3d1c6)
+<img width="501" alt="image" src="https://github.com/wingsvn/layout-in-css/assets/144009709/ab360efe-11bf-4df8-b279-376a1223420a">
+<img width="445" alt="image" src="https://github.com/wingsvn/layout-in-css/assets/144009709/8362aa59-923a-4cac-a473-5961f6e84e82">
+<img width="430" alt="image" src="https://github.com/wingsvn/layout-in-css/assets/144009709/a0b3f513-f99b-42c6-adb3-b95417a3e6cc">
+
 
 # **bouwen**
 Doordat ik mijn schetsen had verdeeld in kolommen en rijen, heb ik een goed beeld gekregen van de vlakverdeling van de layouts. Deze vlakverdeling heb ik kunnen toepassen in mijn code via "grid-template-areas", "grid-template-columns" en "grid-template-rows".
@@ -31,6 +32,7 @@ Doordat ik mijn schetsen had verdeeld in kolommen en rijen, heb ik een goed beel
 "grid-area" hiermee geef ik aan waar elke element staat in de lay-out.
 
 example: basics lay-out 3
+
 <img width="375" alt="image" src="https://github.com/wingsvn/layout-in-css/assets/144009709/c1405136-8d7e-4c15-be3f-6b103a31a6d4">
 De grid van "basic lay-out 3" ziet er als volgt uit: 2 kolommen en 3 rijen. Deze vlakverdeling kun je terug vinden in de code "grid-template-areas.
 Omdat de 2 kolommen een gelijke breedte hebben, heb ik ze beiden 1fr 1fr gegeven, zo wordt de kolombreedte van de kolommen gelijk verdeeld over de ruimte.
