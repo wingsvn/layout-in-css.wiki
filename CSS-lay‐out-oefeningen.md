@@ -2,7 +2,7 @@
 Ik heb de les gevolgd over CSS normal flow, grid en flexbox. Daarna heb de opdracht erbij gepakt op Github, de instructies gelezen en de deeltaak geforkt naar mijn eigen repository.
 <img width="545" alt="Scherm­afbeelding 2023-10-03 om 20 57 02" src="https://github.com/wingsvn/layout-in-css/assets/144009709/90fff8b4-a019-4baa-b679-842973c6c8cf">
 
-Ik heb nog even naar de powerpoint slides van de les gekeken en de toegevoegde artikelen/bronnen globaal doorgenomen. En hoewel ik de opdracht begreep wat de bedoeling was van de opdracht, wist ik toch niet zo goed hoe of waar ik moest beginnen.
+Ik heb nog even naar de powerpoint slides van de les gekeken en de toegevoegde artikelen/bronnen globaal doorgenomen. En hoewel ik begreep wat de bedoeling was van de opdracht, wist ik toch niet zo goed hoe of waar ik moest beginnen.
 
 # **ontwerpen**
 Ik had de eerste layout nagetekend, maar wist verder nog steeds niet hoe ik verder moest. Ik heb mijn klasgenoot gevraagd hoe zij dit heeft aangepakt en bij haar meegekeken met de eerste CSS layout oefening. Ik heb hierna gelijk een beter beeld gekregen bij hoe ik de opdracht moet uitwerken en zowel hoe de code als de breakdownschets moet.
