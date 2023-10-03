@@ -1,6 +1,7 @@
 # **analyseren**
 Ik heb de les gevolgd over CSS normal flow, grid en flexbox. Daarna heb de opdracht erbij gepakt op Github, de instructies gelezen en de deeltaak geforkt naar mijn eigen repository.
 <img width="545" alt="Scherm­afbeelding 2023-10-03 om 20 57 02" src="https://github.com/wingsvn/layout-in-css/assets/144009709/90fff8b4-a019-4baa-b679-842973c6c8cf">
+
 Ik heb nog even naar de powerpoint slides van de les gekeken en de toegevoegde artikelen/bronnen globaal doorgenomen. En hoewel ik de opdracht begreep wat de bedoeling was van de opdracht, wist ik toch niet zo goed hoe of waar ik moest beginnen.
 
 # **ontwerpen**
@@ -30,6 +31,7 @@ Doordat ik mijn schetsen had verdeeld in kolommen en rijen, heb ik een goed beel
 "grid-area" hiermee geef ik aan waar elke element staat in de lay-out.
 
 example: basics lay-out 3
+
 <img width="375" alt="image" src="https://github.com/wingsvn/layout-in-css/assets/144009709/c1405136-8d7e-4c15-be3f-6b103a31a6d4">
 
 De grid van "basic lay-out 3" ziet er als volgt uit: 2 kolommen en 3 rijen. Deze vlakverdeling kun je terug vinden in de code "grid-template-areas.
