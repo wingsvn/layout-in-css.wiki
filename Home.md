@@ -40,6 +40,9 @@ Omdat de rij van het element "main" een groot deel van de lengte van de hele rui
 
 Nadat ik er 2 had gedaan, ging de rest ook prima. Aan de advanced lay-outs ben ik niet toegekomen, daar begon ik ook weer een beetje vast te lopen.
 
+# **integreren**
+Ik heb mijn code live gezet door te pushen naar Github.
+
 https://wingsvn.github.io/layout-in-css/src/basic/basic-layout-1.html
 https://wingsvn.github.io/layout-in-css/src/basic/basic-layout-2.html
 https://wingsvn.github.io/layout-in-css/src/basic/basic-layout-3.html
@@ -49,9 +52,6 @@ https://wingsvn.github.io/layout-in-css/src/basic/basic-layout-6.html
 https://wingsvn.github.io/layout-in-css/src/basic/basic-layout-7.html
 https://wingsvn.github.io/layout-in-css/src/basic/basic-layout-8.html
 https://wingsvn.github.io/layout-in-css/src/basic/basic-layout-9.html
-
-# **integreren**
-Ik heb mijn code live gezet door te pushen naar Github.
 
 # **testen**
 Tussendoor bij de basic lay-out oefeningen test ik altijd even of de lay-out er uit ziet zoals ik hem moet hebben. Af en toe moet ik dan nog wat aanpassen aan bijv. de waardes. Maar na een paar aanpassingen, is alles eruit gekomen zoals het bedoeld is.
