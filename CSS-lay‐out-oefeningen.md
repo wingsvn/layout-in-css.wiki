@@ -44,13 +44,21 @@ Nadat ik er 2 had gedaan, kon ik deze regels implementeren op de rest van de lay
 Ik heb mijn code live gezet door te pushen naar Github.
 
 https://wingsvn.github.io/layout-in-css/src/basic/basic-layout-1.html
+
 https://wingsvn.github.io/layout-in-css/src/basic/basic-layout-2.html
+
 https://wingsvn.github.io/layout-in-css/src/basic/basic-layout-3.html
+
 https://wingsvn.github.io/layout-in-css/src/basic/basic-layout-4.html
+
 https://wingsvn.github.io/layout-in-css/src/basic/basic-layout-5.html
+
 https://wingsvn.github.io/layout-in-css/src/basic/basic-layout-6.html
+
 https://wingsvn.github.io/layout-in-css/src/basic/basic-layout-7.html
+
 https://wingsvn.github.io/layout-in-css/src/basic/basic-layout-8.html
+
 https://wingsvn.github.io/layout-in-css/src/basic/basic-layout-9.html
 
 # **testen**
